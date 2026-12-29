@@ -1,5 +1,5 @@
 # Project Pinga — BY EXPBPM
-## Contribuições e créditos de desenvolvimento — até a versão 1.1.5
+## desenvolvimento — até a versão 1.1.5
 
 **Autoria do projeto, direção técnica e desenvolvimento das adaptações: EXPBPM.** Com auxílio de Codex, Dot do ChatGPT e GPT-OSS.
 
@@ -24,7 +24,6 @@ O Project Pinga nasceu da iniciativa da EXPBPM de ampliar o suporte a diferentes
 
 ## Registro cumulativo das próximas versões
 
-Cada versão deverá acrescentar as modificações efetivamente conduzidas pela EXPBPM, com descrição da mudança, componente afetado e resultado de validação quando disponível. O registro deve distinguir código novo, adaptação de código existente, integração de dependências e contribuições externas. As entradas anteriores devem ser preservadas.
 
 ## Bases e licenças
 
